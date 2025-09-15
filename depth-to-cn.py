@@ -66,8 +66,8 @@ def calc_stats(windowFile,autoControlWindows,XnonParControlWindows):
     res['aMeanRestricted'] = np.mean(res['aDepthsRestricted'])
     res['aSTDRestricted'] = np.std(res['aDepthsRestricted'])
     res['xMeanRestricted'] = np.mean(res['xDepthsRestricted'])
-    res['xSTDRestricted'] = np.std(res['xDepthsRestricted'])        
-    res['resStr'] = '%f\t%f\t%f\t%f' % (res['aMeanRestricted'],res['aSTDRestricted'],res['xMeanRestricted'],res['xSTDRestricted'])
+    res['xSTDRestricted'] = np.std(res['xDepthsRestricted'])
+    res['resStr'] = '%.17g\t%.17g\t%.17g\t%.17g' % (res['aMeanRestricted'], res['aSTDRestricted'], res['xMeanRestricted'], res['xSTDRestricted'])
     return res
 ###############################################################################
 
